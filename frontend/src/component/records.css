@@ -1,0 +1,54 @@
+/* Records.css */
+
+/* Sidebar heading spacing */
+aside h1 {
+  margin-bottom: 2rem; /* Better than mb-50 */
+}
+
+/* Header container spacing */
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0px 10px;
+}
+
+.main {
+  padding: 10px 10px;
+}
+
+/* Total users card styling */
+.total-users {
+  background-color: white;
+  padding: 1rem 1.5rem;
+  border-radius: 1rem;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-top: 10px;
+}
+
+/* Search wrapper */
+.search-wrapper {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  margin-bottom: 10px;
+}
+
+.userinin {
+  padding: 10px;
+}
+
+/* User card hover effect */
+.user-card {
+  transition: all 0.3s ease;
+}
+
+.user-card:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
